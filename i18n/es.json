@@ -38,7 +38,7 @@
     "eyebrow": "Registro de entrenamientos y contador de calorías",
     "title": "Registra entrenamientos. Cuenta calorías. <span class=\"accent\">Dirige a tus clientes.</span>",
     "lead": "TrainHub reúne planes de entrenamiento, nutrición y progreso en un solo lugar, para ti y para las personas que entrenas.",
-    "free": "Gratis en iPhone y Android"
+    "coachQuestion": "¿Entrenas a clientes?"
   },
   "invite": {
     "title": "Alguien ha compartido contigo su perfil de TrainHub",
@@ -67,7 +67,8 @@
         "Crea un programa una vez y asígnalo con un toque",
         "Consulta sus entrenamientos, su nutrición y sus fotos de progreso",
         "Elige exactamente qué comparte contigo cada cliente"
-      ]
+      ],
+      "panel": "Abrir el panel de entrenador"
     }
   },
   "features": {
@@ -185,6 +186,7 @@
     "text": "Descarga TrainHub y configura tu plan en un par de minutos."
   },
   "footer": {
+    "coachPanel": "Panel de entrenador",
     "support": "Soporte",
     "privacy": "Política de privacidad",
     "terms": "Términos de uso",

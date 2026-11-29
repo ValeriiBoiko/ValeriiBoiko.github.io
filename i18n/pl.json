@@ -38,7 +38,7 @@
     "eyebrow": "Dziennik treningowy i licznik kalorii",
     "title": "Zapisuj treningi. Licz kalorie. <span class=\"accent\">Prowadź podopiecznych.</span>",
     "lead": "TrainHub łączy plany treningowe, żywienie i postępy w jednym miejscu, dla Ciebie i dla osób, które trenujesz.",
-    "free": "Za darmo na iPhone i Androida"
+    "coachQuestion": "Prowadzisz podopiecznych?"
   },
   "invite": {
     "title": "Ktoś udostępnił Ci swój profil TrainHub",
@@ -67,7 +67,8 @@
         "Stwórz plan raz i przypisz go jednym dotknięciem",
         "Przeglądaj treningi, żywienie i zdjęcia postępów",
         "Ustal, co dokładnie udostępnia Ci każdy podopieczny"
-      ]
+      ],
+      "panel": "Otwórz panel trenera"
     }
   },
   "features": {
@@ -185,6 +186,7 @@
     "text": "Pobierz TrainHub i skonfiguruj swój plan w kilka minut."
   },
   "footer": {
+    "coachPanel": "Panel trenera",
     "support": "Pomoc",
     "privacy": "Polityka prywatności",
     "terms": "Warunki korzystania",

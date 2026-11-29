@@ -38,7 +38,7 @@
     "eyebrow": "Workout and calorie tracker",
     "title": "Log workouts. Count calories. <span class=\"accent\">Coach clients.</span>",
     "lead": "TrainHub brings training plans, nutrition and progress into one place, for you and for the people you coach.",
-    "free": "Free on iPhone and Android"
+    "coachQuestion": "Coaching clients?"
   },
   "invite": {
     "title": "Someone shared their TrainHub profile with you",
@@ -67,7 +67,8 @@
         "Build programs once and assign them in a tap",
         "See clients' workouts, nutrition and progress photos",
         "Choose exactly what each client shares with you"
-      ]
+      ],
+      "panel": "Open the coach panel"
     }
   },
   "features": {
@@ -185,6 +186,7 @@
     "text": "Download TrainHub and set up your plan in a couple of minutes."
   },
   "footer": {
+    "coachPanel": "Coach panel",
     "support": "Support",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
