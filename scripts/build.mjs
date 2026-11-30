@@ -77,7 +77,7 @@ const renderJsonLd = (lang, dict) => {
       url: urlFor(lang),
       downloadUrl: [APP_STORE_URL, PLAY_URL],
       image: `${SITE}/images/app-icon.png`,
-      screenshot: `${SITE}/images/og-image.png`,
+      screenshot: `${SITE}/images/og-image-v2.png`,
       offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'},
       author: {'@type': 'Organization', name: 'TrainHub', url: `${SITE}/`},
     },
