@@ -230,6 +230,21 @@
             </div>
           </div>
 
+          <!-- Shown by script.js when the link carries a booking claim (?b=&t=); wins over the invite card -->
+          <div class="invite-card" id="claim-card" hidden>
+            <img src="/images/mascot/tiger-peek.png" alt="" width="104" height="49" class="invite-tiger" />
+            <h2>Add your session to TrainHub</h2>
+            <p>Install TrainHub, then tap the link in your email again. Already have it? Open it here.</p>
+            <div class="invite-actions">
+              <button type="button" class="btn btn-primary" id="open-claim-app">Open in TrainHub</button>
+              <a class="btn btn-secondary" href="https://apple.co/3LEplAn" data-store="ios">Get the app</a>
+            </div>
+            <div class="loading" id="claim-loading" role="status" aria-live="polite">
+              <span class="spinner" aria-hidden="true"></span>
+              Opening TrainHub…
+            </div>
+          </div>
+
           <div class="store-row">
             <a class="store-btn" href="https://apple.co/3LEplAn" data-store="ios">
               <img src="/images/apps-store-logo.png" alt="Download on the App Store" width="150" height="44" />
@@ -487,7 +502,7 @@
   </footer>
 
   <script id="lang-data" type="application/json">{"current":"en","langs":{"en":{"href":"/","text":"This page is also available in English.","action":"Switch","dismiss":"Dismiss"},"pl":{"href":"/pl/","text":"Ta strona jest dostępna również po polsku.","action":"Przełącz","dismiss":"Zamknij"},"uk":{"href":"/uk/","text":"Ця сторінка доступна також українською.","action":"Перейти","dismiss":"Закрити"},"es":{"href":"/es/","text":"Esta página también está disponible en español.","action":"Cambiar","dismiss":"Cerrar"}}}</script>
-  <script src="/script.js?v=e00fa53fd8" defer></script>
+  <script src="/script.js?v=3feb5a9f3d" defer></script>
 </body>
 
 </html>

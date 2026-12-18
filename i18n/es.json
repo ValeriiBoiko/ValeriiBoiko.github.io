@@ -47,6 +47,13 @@
     "get": "Descargar la app",
     "loading": "Abriendo TrainHub…"
   },
+  "claim": {
+    "title": "Añade tu sesión a TrainHub",
+    "text": "Instala TrainHub y vuelve a tocar el enlace de tu correo. ¿Ya la tienes? Ábrela aquí.",
+    "open": "Abrir en TrainHub",
+    "get": "Descargar la app",
+    "loading": "Abriendo TrainHub…"
+  },
   "audience": {
     "title": "Una app, dos formas de entrenar",
     "you": {

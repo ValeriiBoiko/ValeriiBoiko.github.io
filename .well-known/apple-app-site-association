@@ -1,17 +1,19 @@
 {
   "applinks": {
-    "apps": [],
     "details": [
       {
-        "appID": "ZQ6Q8H2H2X.com.vboiko.trainhub",
-        "paths": [
-          "NOT /terms.html",
-          "NOT /privacy-policy.html",
-          "NOT /support.html",
-          "NOT /terms",
-          "NOT /privacy-policy",
-          "NOT /support",
-          "*"
+        "appIDs": ["ZQ6Q8H2H2X.com.vboiko.trainhub"],
+        "components": [
+          {
+            "/": "/",
+            "?": { "u": "?*" },
+            "comment": "Connection request: https://thapp.pro/?u=<userId>. Everything else stays on the website."
+          },
+          {
+            "/": "/",
+            "?": { "b": "?*", "t": "?*" },
+            "comment": "Booking claim: https://thapp.pro/?b=<bookingId>&t=<token>."
+          }
         ]
       }
     ]

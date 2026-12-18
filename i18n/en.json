@@ -47,6 +47,13 @@
     "get": "Get the app",
     "loading": "Opening TrainHub…"
   },
+  "claim": {
+    "title": "Add your session to TrainHub",
+    "text": "Install TrainHub, then tap the link in your email again. Already have it? Open it here.",
+    "open": "Open in TrainHub",
+    "get": "Get the app",
+    "loading": "Opening TrainHub…"
+  },
   "audience": {
     "title": "One app, two ways to train",
     "you": {

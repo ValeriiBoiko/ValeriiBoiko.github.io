@@ -114,6 +114,21 @@
             </div>
           </div>
 
+          <!-- Shown by script.js when the link carries a booking claim (?b=&t=); wins over the invite card -->
+          <div class="invite-card" id="claim-card" hidden>
+            <img src="/images/mascot/tiger-peek.png" alt="" width="104" height="49" class="invite-tiger" />
+            <h2>{{claim.title}}</h2>
+            <p>{{claim.text}}</p>
+            <div class="invite-actions">
+              <button type="button" class="btn btn-primary" id="open-claim-app">{{claim.open}}</button>
+              <a class="btn btn-secondary" href="https://apple.co/3LEplAn" data-store="ios">{{claim.get}}</a>
+            </div>
+            <div class="loading" id="claim-loading" role="status" aria-live="polite">
+              <span class="spinner" aria-hidden="true"></span>
+              {{claim.loading}}
+            </div>
+          </div>
+
           <div class="store-row">
             <a class="store-btn" href="https://apple.co/3LEplAn" data-store="ios">
               <img src="/images/apps-store-logo.png" alt="{{badges.appStore}}" width="150" height="44" />

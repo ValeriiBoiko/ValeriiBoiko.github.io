@@ -47,6 +47,13 @@
     "get": "Pobierz aplikację",
     "loading": "Otwieranie TrainHub…"
   },
+  "claim": {
+    "title": "Dodaj swój trening do TrainHub",
+    "text": "Zainstaluj TrainHub, a potem ponownie kliknij link w swoim e-mailu. Masz już aplikację? Otwórz ją tutaj.",
+    "open": "Otwórz w TrainHub",
+    "get": "Pobierz aplikację",
+    "loading": "Otwieranie TrainHub…"
+  },
   "audience": {
     "title": "Jedna aplikacja, dwa sposoby trenowania",
     "you": {

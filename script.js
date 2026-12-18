@@ -20,6 +20,8 @@ function getUrlParams() {
   const urlParams = new URLSearchParams(window.location.search);
   return {
     userId: urlParams.get("u"),
+    bookingId: urlParams.get("b"),
+    token: urlParams.get("t"),
   };
 }
 
@@ -28,7 +30,9 @@ function buildDeepLink() {
   const params = getUrlParams();
   let deepLink = "trainhub://";
 
-  if (params.userId) {
+  if (params.bookingId && params.token) {
+    deepLink += `claim?b=${encodeURIComponent(params.bookingId)}&t=${encodeURIComponent(params.token)}`;
+  } else if (params.userId) {
     deepLink += `user/${encodeURIComponent(params.userId)}`;
   }
 
@@ -36,8 +40,8 @@ function buildDeepLink() {
 }
 
 // Open app function
-function openApp() {
-  const loading = document.getElementById("loading");
+function openApp(loadingId = "loading") {
+  const loading = document.getElementById(loadingId);
   if (loading) {
     loading.classList.add("show");
   }
@@ -76,14 +80,30 @@ function setupStoreButtons() {
   });
 }
 
+// Booking claim links (?b=<bookingId>&t=<token>) show the claim card instead of the invite card.
+function isClaimLink() {
+  const params = getUrlParams();
+  return Boolean(params.bookingId && params.token);
+}
+
 // Shared profile links (?u=<userId>) show the invite card at the top of the page.
 function setupInvite() {
   const card = document.getElementById("invite-card");
-  if (!card || !getUrlParams().userId) {
+  if (!card || !getUrlParams().userId || isClaimLink()) {
     return;
   }
   card.hidden = false;
-  document.getElementById("open-app").addEventListener("click", openApp);
+  document.getElementById("open-app").addEventListener("click", () => openApp("loading"));
+}
+
+// Booking claim links show the claim card at the top of the page.
+function setupClaim() {
+  const card = document.getElementById("claim-card");
+  if (!card || !isClaimLink()) {
+    return;
+  }
+  card.hidden = false;
+  document.getElementById("open-claim-app").addEventListener("click", () => openApp("claim-loading"));
 }
 
 // Suggest the visitor's browser language once; never redirect automatically.
@@ -132,7 +152,7 @@ function setupLanguageSuggestion() {
   banner.hidden = false;
 }
 
-// Keep ?u= when switching language, so a shared link survives the switch.
+// Keep the whole query (?u=, ?b=&t=) when switching language, so a shared link survives the switch.
 function keepQueryOnLanguageLinks() {
   if (!window.location.search) {
     return;
@@ -170,6 +190,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   setupStoreButtons();
   setupInvite();
+  setupClaim();
   keepQueryOnLanguageLinks();
   setupLanguageSuggestion();
   setupReveal();
